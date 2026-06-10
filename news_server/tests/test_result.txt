@@ -1,0 +1,98 @@
+[OK] Server running at http://127.0.0.1:8091
+[Server]: News MCP Server v1.27.2
+[Tools]: ['news_search', 'news_fetch', 'news_summary']
+
+============================================================
+[Parsed 4 articles matching 'Pilbara']
+============================================================
+
+--- Article 1 ---
+  title: Rio Tinto Pilbara Iron Ore Terminals Resume After Cyclone Narelle
+  url: https://www.worldports.org/rio-tinto-three-iron-ore-terminals-resume-operations/
+  source: Mining.com
+  published_at: 2026-06-08T10:30:00+08:00
+  tags: ['iron ore', 'Pilbara', 'Rio Tinto', 'cyclone']
+  summary: Rio Tinto said three of its four iron ore terminals in the Pilbara region of Western Australia have resumed operations after Tropical Cyclone Narelle swept through the area. Full-year 2026 shipment guidance remains unchanged despite the brief disruption to loading operations.
+
+--- Article 2 ---
+  title: PLS Stock Drops Ahead of ASX Open With Lithium Plant Tests Underway
+  url: https://www.bez-kabli.pl/pls-stock-drops-ahead-of-asx-open-with-lithium-plant-tests-underway/
+  source: CNBC -- Metals & Mining
+  published_at: 2026-06-07T21:05:00+08:00
+  tags: ['lithium', 'Pilbara', 'ASX', 'stock']
+  summary: Pilbara Minerals (PLS) fell 3.75% on Friday to A$5.91. PLS launched its Pilgangoora mid-stream lithium facility on June 5, Australia's first mine-site lithium mid-stream processing plant. The demonstration plant uses electric calcination to turn spodumene concentrate into lithium phosphate. First pr
+
+--- Article 3 ---
+  title: Consul General Fu Lihua Visits the Western Range Iron Ore Project in Pilbara
+  url: https://perth.china-consulate.gov.cn/eng/notc/202606/t20260604_11937634.htm
+  source: InvestmentMine
+  published_at: 2026-06-04T16:47:00+08:00
+  tags: ['iron ore', 'Pilbara', 'Rio Tinto', 'Baowu', 'China']
+  summary: Consul General Fu Lihua visited the West Range iron ore project located in the Pilbara area of Western Australia, a joint venture between Baowu and Rio Tinto. Fu highly commended the project's significance and encouraged Baowu and Rio Tinto to uphold sincere cooperation for safe production and mutua
+
+--- Article 4 ---
+  title: Pilbara Minerals March Quarter Output Beats Consensus at Record 232kt
+  url: https://www.reuters.com/world/asia-pacific/australian-lithium-miner-pls-says-energy-security-concerns-driving-demand-growth-2026-04-24/
+  source: CNBC -- Metals & Mining
+  published_at: 2026-04-24T08:00:00+08:00
+  tags: ['lithium', 'Pilbara', 'production', 'earnings']
+  summary: Pilbara Minerals hit a record 232,436 dry metric tonnes of spodumene concentrate production for the March quarter, beating consensus estimates. Analyst Kaan Peker from RBC Capital called it a clear beat, driven by stronger-than-expected production and a meaningful cost outperformance. The Ngungaju r
+
+RAW_JSON_START
+[
+  {
+    "published_at": "2026-06-08T10:30:00+08:00",
+    "source": "Mining.com",
+    "summary": "Rio Tinto said three of its four iron ore terminals in the Pilbara region of Western Australia have resumed operations after Tropical Cyclone Narelle swept through the area. Full-year 2026 shipment guidance remains unchanged despite the brief disruption to loading operations.",
+    "tags": [
+      "iron ore",
+      "Pilbara",
+      "Rio Tinto",
+      "cyclone"
+    ],
+    "title": "Rio Tinto Pilbara Iron Ore Terminals Resume After Cyclone Narelle",
+    "url": "https://www.worldports.org/rio-tinto-three-iron-ore-terminals-resume-operations/"
+  },
+  {
+    "published_at": "2026-06-07T21:05:00+08:00",
+    "source": "CNBC -- Metals & Mining",
+    "summary": "Pilbara Minerals (PLS) fell 3.75% on Friday to A$5.91. PLS launched its Pilgangoora mid-stream lithium facility on June 5, Australia's first mine-site lithium mid-stream processing plant. The demonstration plant uses electric calcination to turn spodumene concentrate into lithium phosphate. First product targeted for September quarter. PLS hit record 232,436 dry metric tonnes of spodumene concentrate production for the March quarter.",
+    "tags": [
+      "lithium",
+      "Pilbara",
+      "ASX",
+      "stock"
+    ],
+    "title": "PLS Stock Drops Ahead of ASX Open With Lithium Plant Tests Underway",
+    "url": "https://www.bez-kabli.pl/pls-stock-drops-ahead-of-asx-open-with-lithium-plant-tests-underway/"
+  },
+  {
+    "published_at": "2026-06-04T16:47:00+08:00",
+    "source": "InvestmentMine",
+    "summary": "Consul General Fu Lihua visited the West Range iron ore project located in the Pilbara area of Western Australia, a joint venture between Baowu and Rio Tinto. Fu highly commended the project's significance and encouraged Baowu and Rio Tinto to uphold sincere cooperation for safe production and mutually beneficial China-Australia cooperation.",
+    "tags": [
+      "iron ore",
+      "Pilbara",
+      "Rio Tinto",
+      "Baowu",
+      "China"
+    ],
+    "title": "Consul General Fu Lihua Visits the Western Range Iron Ore Project in Pilbara",
+    "url": "https://perth.china-consulate.gov.cn/eng/notc/202606/t20260604_11937634.htm"
+  },
+  {
+    "published_at": "2026-04-24T08:00:00+08:00",
+    "source": "CNBC -- Metals & Mining",
+    "summary": "Pilbara Minerals hit a record 232,436 dry metric tonnes of spodumene concentrate production for the March quarter, beating consensus estimates. Analyst Kaan Peker from RBC Capital called it a clear beat, driven by stronger-than-expected production and a meaningful cost outperformance. The Ngungaju restart targets about 200,000 tonnes a year.",
+    "tags": [
+      "lithium",
+      "Pilbara",
+      "production",
+      "earnings"
+    ],
+    "title": "Pilbara Minerals March Quarter Output Beats Consensus at Record 232kt",
+    "url": "https://www.reuters.com/world/asia-pacific/australian-lithium-miner-pls-says-energy-security-concerns-driving-demand-growth-2026-04-24/"
+  }
+]
+RAW_JSON_END
+DONE

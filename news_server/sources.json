@@ -1,0 +1,26 @@
+{
+  "description": "News MCP Server -- RSS / feed sources",
+  "sources": [
+    {
+      "id": "mining-com",
+      "name": "Mining.com",
+      "url": "https://www.mining.com/feed/",
+      "tags": ["mining", "gold", "copper", "lithium", "critical minerals"],
+      "enabled": true
+    },
+    {
+      "id": "cnbc-metals-mining",
+      "name": "CNBC -- Metals & Mining",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+      "tags": ["metals", "mining", "commodities"],
+      "enabled": true
+    },
+    {
+      "id": "investmentmine",
+      "name": "InvestmentMine",
+      "url": "https://www.investmentmine.com/feed/",
+      "tags": ["mining", "investment", "finance"],
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# ============================================================
+# 矿权日报 Agent — 一键编排 3 个 MCP 底层引擎
+# ============================================================
+# 启动: docker-compose up -d --build
+# 停止: docker-compose down
+
+version: "3.8"
+
+services:
+  # ── 新闻数据引擎 ──────────────────────────────────────────
+  news-server:
+    build: .
+    container_name: mining-news-server
+    command: python news_server/mcp_server.py
+    ports:
+      - "8091:8091"
+    env_file:
+      - .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.socket(); s.settimeout(3); s.connect(('127.0.0.1', 8091)); s.close()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+  # ── PDF 解析引擎 ──────────────────────────────────────────
+  pdf-server:
+    build: .
+    container_name: mining-pdf-server
+    command: python pdf_server/mcp_server.py
+    ports:
+      - "8092:8092"
+    env_file:
+      - .env
+    volumes:
+      - ./pdf_data:/app/pdf_data:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.socket(); s.settimeout(3); s.connect(('127.0.0.1', 8092)); s.close()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+  # ── 价格行情引擎 ──────────────────────────────────────────
+  price-server:
+    build: .
+    container_name: mining-price-server
+    command: python price_server/mcp_server.py
+    ports:
+      - "8093:8093"
+    env_file:
+      - .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.socket(); s.settimeout(3); s.connect(('127.0.0.1', 8093)); s.close()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
